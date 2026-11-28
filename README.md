@@ -18,6 +18,7 @@ This list is up to date. Last update: 06/03/23
 2. ⭐️ [Generating detailed prompts for text-to-image models such as Midjourney & Stable Diffusion](https://twitter.com/guyp/status/1598020781065527296)
 3. ⭐️ [A comprehensive repository for everything prompt engineering, ChatGPT included](https://github.com/dair-ai/Prompt-Engineering-Guide)
 4. [Prompto - a community-ran directory of ChatGPT prompts](https://prompto.chat)
+5. [cn-personas](https://github.com/meiqiu912/cn-personas) - Six ready-to-copy Chinese role-play persona prompt packs for practicing difficult conversations; MIT licensed.
 
 ## Using ChatGPT in other apps
 1. [A Chrome extension that presents ChatGPT results next to Google Search](https://twitter.com/zohaibahmed/status/1599191505025261569)
